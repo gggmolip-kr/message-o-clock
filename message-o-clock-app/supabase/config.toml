@@ -1,0 +1,20 @@
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+
+[studio]
+enabled = true
+port = 54323
+
+[functions.get-server-time]
+verify_jwt = false
+
+[functions.submit-message]
+verify_jwt = false
+
+[functions.toss-login]
+verify_jwt = false
